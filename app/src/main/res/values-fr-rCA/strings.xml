@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Image du jour de la NASA</string>
+
+    <string name="menu_help">Aide</string>
+    <string name="ok">OK</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_nasa_search">Recherche NASA</string>
+    <string name="nav_favourites">Favoris</string>
+    <string name="nav_settings">Parametres</string>
+
+    <string name="title_activity_main">Accueil v1.0</string>
+    <string name="title_activity_nasa_search">Recherche NASA v1.0</string>
+    <string name="title_activity_favourites">Favoris v1.0</string>
+    <string name="title_activity_detail">Details de l image v1.0</string>
+    <string name="title_activity_settings">Parametres v1.0</string>
+
+    <string name="hint_enter_date">Choisir une date</string>
+    <string name="button_pick_date">Choisir la date</string>
+    <string name="button_fetch">Charger l image</string>
+    <string name="button_save_favourite">Ajouter aux favoris</string>
+
+    <string name="label_date">Date :</string>
+    <string name="label_title">Titre :</string>
+    <string name="label_url">URL :</string>
+    <string name="label_hdurl">URL HD :</string>
+    <string name="label_explanation">Explication :</string>
+
+    <string name="toast_saved">Enregistre dans les favoris</string>
+    <string name="toast_deleted">Supprime</string>
+    <string name="toast_error">Erreur de chargement</string>
+
+    <string name="snackbar_loading">Chargement depuis la NASA</string>
+
+    <string name="help_nasa_search">Choisissez une date et chargez l image NASA de ce jour, puis enregistrez-la dans les favoris.</string>
+    <string name="help_favourites">Cet ecran affiche vos images NASA enregistrees. Touchez pour voir les details. Appui long pour supprimer.</string>
+    <string name="help_detail">Cet ecran affiche les informations completes d une image NASA. Touchez l URL HD pour l ouvrir dans le navigateur.</string>
+    <string name="help_settings">Activez la memorisation de la derniere date pour la recharger automatiquement.</string>
+
+    <string name="pref_remember_date">Memoriser la derniere date</string>
+    <string name="pref_title">Preferences</string>
+
+    <string name="nav_open">Ouvrir la navigation</string>
+    <string name="nav_close">Fermer la navigation</string>
+
+    <string name="nav_header_desc">En-tete de navigation</string>
+    <string name="nav_header_title">Application NASA</string>
+    <string name="nav_header_subtitle">nasaimageoftheday</string>
+
+    <string name="menu_home">Accueil</string>
+    <string name="menu_gallery">Galerie</string>
+    <string name="menu_slideshow">Diaporama</string>
+</resources>
